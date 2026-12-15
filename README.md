@@ -8,8 +8,8 @@ Sitio web de **Don Pica**, pica pollo dominicano (República Dominicana).
 
 ## Pedidos
 
-Todos los botones de pedir abren WhatsApp al número del negocio
-**+1 809-693-2648** con el texto del pedido prellenado (`wa.me`).
+Don Pica aún no tiene número de pedidos asignado; el canal de pedidos
+queda por definir. La página no enlaza a ningún número de WhatsApp.
 
 ## Publicación (GitHub Pages)
 
